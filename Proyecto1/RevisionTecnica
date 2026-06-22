@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datos Revisión Técnica</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            background: #3b6ea5;
+            color: white;
+            padding: 10px;
+            margin-top: 0;
+            text-align: center;
+        }
+        .section {
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            margin-top: 20px;
+        }
+        .item {
+            margin: 5px 0;
+        }
+        .label {
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Datos<br>Revisión Técnica</h2>
+
+        <div class="item"><span class="label">PLACA PATENTE:</span> xx8442</div>
+        <div class="item"><span class="label">Marca:</span> TOYOTA</div>
+        <div class="item"><span class="label">Tipo:</span> AUTOMOVIL</div>
+        <div class="item"><span class="label">Modelo:</span> YARIS</div>
+        <div class="item"><span class="label">Año Fab.:</span> 2000</div>
+
+        <div class="section">
+            <h3>REVISION TECNICA</h3>
+            <div class="item"><span class="label">Región:</span> VI del Libertador B. O’Higgins</div>
+            <div class="item"><span class="label">N° Cert:</span> x061600028840xxx</div>
+            <div class="item"><span class="label">Fecha:</span> 14-05-20xx</div>
+            <div class="item"><span class="label">Estado:</span> Revisión vigente</div>
+            <div class="item"><span class="label">Fecha Venc.:</span> 31-05-20xx</div>
+            <div class="item"><span class="label">Nombre PRT:</span> CHILENA DE REVISIONES TÉCNICAS SPA.</div>
+            <div class="item"><span class="label">Dirección PRT:</span> Manuel Antonio Matta N° 0</div>
+        </div>
+
+        <div class="section">
+            <h3>REVISION GASES</h3>
+            <div class="item"><span class="label">Región:</span> VI del Libertador B. O’Higgins</div>
+            <div class="item"><span class="label">N° Cert:</span> x061600028840xxx</div>
+            <div class="item"><span class="label">Fecha:</span> 14-05-20xx</div>
+            <div class="item"><span class="label">Estado:</span> Revisión vigente</div>
+            <div class="item"><span class="label">Fecha Venc.:</span> 31-05-20xx</div>
+            <div class="item"><span class="label">Nombre PRT:</span> CHILENA DE REVISIONES TÉCNICAS SPA.</div>
+            <div class="item"><span class="label">Dirección PRT:</span> Manuel Antonio Matta N° 0</div>
+        </div>
+
+        <footer>Ministerio de Transporte y Telecomunicaciones</footer>
+    </div>
+</body>
+</html>
